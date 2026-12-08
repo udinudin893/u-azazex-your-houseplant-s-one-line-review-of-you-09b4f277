@@ -3,14 +3,17 @@
 
 Writes the plant's one-line performance review of its caretaker to
 /output/entry.txt. Standard library only; no network access, no files read.
+
+Panel pick (2 of 3 judges): the schedule-known-only-to-him line — the
+plant docked one star per dead leaf.
 """
 
 import os
 
 LINE = (
-    "I asked for indirect light and a drink on Sundays. "
-    "I got a north-facing shelf and a monsoon every third Tuesday. "
-    "Still alive. Still disappointed."
+    "He waters me on a schedule known only to him: never. "
+    "I survive on spite, tap water, and the occasional guilt-spiral. "
+    "Three stars, docking one per dead leaf."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
