@@ -1,0 +1,7 @@
+# make.fun kit (downloaded tooling, not part of the entry)
+u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277-kit/
+# local run output
+entry.txt
+output/
+__pycache__/
+*.pyc
